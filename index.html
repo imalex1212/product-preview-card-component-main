@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    /* Import both fonts at the top */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Fraunces:wght@400;700&display=swap');
+
+    /* Attribution text uses Montserrat */
+    .attribution {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      line-height: 13.2px;
+      /* 120% of 11px */
+      text-align: center;
+    }
+
+    .attribution a {
+      font-family: 'Fraunces', serif;
+      /* link uses Fraunces */
+      color: hsl(228, 45%, 44%);
+      text-decoration: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+
+  <main>
+    <section class="min-h-screen bg-orange-100 flex items-center justify-center ">
+      <div class="flex flex-col md:flex-row max-w-[600px] rounded-lg overflow-hidden shadow-lg bg-white">
+        <!-- img product -->
+        <div class="md:w-1/2">
+          <img src="images/image-product-desktop.jpg" class="hidden md:block w-full h-full object-cover" alt="Desktop">
+          <img src="images/image-product-mobile.jpg" class="block md:hidden w-full h-full object-cover" alt="Mobile">
+        </div>
+        <!-- Content -->
+        <div class="md:w-1/2 bg-white p-8 flex flex-col">
+          <!-- Title -->
+          <div class="pb-8">
+            <h1 class="text-gray-500 pb-4 font-[Montserrat] font-medium text-[12px] leading-[14.4px] tracking-[5px]">Perfume</h1>
+            <h2 class="text-gray-950 pb-4 font-[Fraunces] font-bold text-[32px] leading-[32px] tracking-[0px]">Gabrielle Essence Eau De Parfum</h2>
+            <p class="text-gray-500  font-[Montserrat] font-medium text-[14px] leading-[22.4px] tracking-[0px]">A floral, solar and voluptuous interpretation composed by Olivier Polge,
+              Perfumer-Creator for the House of CHANEL.</p>
+          </div>
+          <!-- Price -->
+           <div class="pb-8 flex gap-4 items-center">
+            <span class="text-emerald-700 font-[Fraunces] font-bold text-[32px] leading-[32px] tracking-[0px]">$149.99</span>
+            <span class="line-through text-gray-500 font-[Montserrat] font-medium text-[13px] leading-[15.6px] tracking-[0px]">$169.99</span>
+           </div>
+          <!-- Button -->
+           <button class="flex items-center justify-center bg-emerald-700 hover:bg-emerald-800 text-white cursor-pointer font-[Montserrat] font-bold text-[14px] leading-[15.4px] rounded-lg w-full py-4 gap-2">
+            <img src="images/icon-cart.svg" alt="">
+            <span>Add to Cart</span>
+           </button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
